@@ -1,4 +1,4 @@
-﻿
+
 *, *::before, *::after {
     margin: 0;
     padding: 0;
@@ -27,7 +27,7 @@ body {
     overflow: hidden;
 }
 
-  
+ 
     body::before {
         content: "";
         position: absolute;
@@ -53,9 +53,7 @@ body {
 
 
 .profile {
-    width:90vw;
-    height: 85vh;
-    max-width: none;
+    width: 480px;
     padding: 6rem 5rem;
     border-radius: 2rem;
     text-align: center;
@@ -66,9 +64,6 @@ body {
     animation: fadeIn 1.2s ease forwards;
     transform: translateY(30px);
     opacity: 0;
-    justify-content: center;
-    flex-direction: column;
-    align-items:center;
 }
 
 @keyframes fadeIn {
@@ -79,7 +74,7 @@ body {
 }
 
 .profile-img {
-    width: 48rem;
+    width: 18rem;
     margin: 0 auto 3rem;
     position: relative;
 }
@@ -98,16 +93,16 @@ body {
 
 
 .profile-title h1 {
-    font-size: 8rem;
+    font-size: 4rem;
     color: var(--text-light);
     letter-spacing: 2px;
     text-shadow: 0 0 15px var(--primary);
 }
 
 .profile-title h2 {
-    font-size: 4rem;
+    font-size: 1.8rem;
     color: #aaa;
-    margin: 3.5rem 0 4rem;
+    margin: 1.5rem 0 4rem;
 }
 
 
@@ -124,8 +119,8 @@ ul {
     .social-media li a {
         position: relative;
         display: block;
-        padding: 4.5rem 0;
-        font-size:4rem;
+        padding: 2rem 0;
+        font-size: 1.8rem;
         border-radius: 1rem;
         font-weight: bold;
         color: white;
@@ -135,13 +130,12 @@ ul {
         transition: 0.3s ease;
     }
 
-
         .social-media li a:hover {
             transform: translateY(-5px);
             box-shadow: 0 10px 30px rgba(138,43,226,0.6);
         }
 
- 
+   
         .social-media li a::after {
             content: "";
             position: absolute;
@@ -160,7 +154,6 @@ ul {
             height: 300px;
             opacity: 0;
         }
-
 
 @media(max-width:768px) {
     .profile {
